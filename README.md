@@ -1,9 +1,7 @@
-### Name : আপনার নাম লিখুন
+# Assignment : Assignment 03
 
-### Email: (আপনার জিমেইল এড্রেস লিখুন যে যে জিমেইল দিয়ে আপনি কোর্স purchase করেছেন)
+### Name : Shafiqul Bari
 
-[ Live url]
+### Email: sbmobin1@gmail.com
 
-Assignent : Assignment 03
-Name : Shafiqul Bari
-Email :sbmobin1@gmail.com
+[ Live url](https://shafiqulbari.github.io/portfolio/)
